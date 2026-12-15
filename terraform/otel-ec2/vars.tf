@@ -139,7 +139,7 @@ variable "ec2_A2Q" {
         }
       }
       "A2Q_config6_amd64:windows_2025" = {
-        ami             = "ami-059a9049ae7e40d51"
+        ami             = "ami-0bda50f1f8844d701"
         subnet          = "subnet-0c2046d7a0595aa2c"
         security_groups = ["sg-075f379cc5612e984"]
         key_name        = "caos-dev-arm"
@@ -166,7 +166,7 @@ variable "ec2_A2Q" {
         }
       }
       "A2Q_config8_amd64:windows_2025" = {
-        ami             = "ami-059a9049ae7e40d51"
+        ami             = "ami-0bda50f1f8844d701"
         subnet          = "subnet-0c2046d7a0595aa2c"
         security_groups = ["sg-075f379cc5612e984"]
         key_name        = "caos-dev-arm"
@@ -681,7 +681,7 @@ variable "ec2_otels" {
         }
       }
       "amd64:windows_2016" = {
-        ami             = "ami-0c465d57affbebd78"
+        ami             = "ami-0dbe1f922bd83ecf9"
         subnet          = "subnet-0c2046d7a0595aa2c"
         security_groups = ["sg-075f379cc5612e984"]
         key_name        = "caos-dev-arm"
@@ -694,7 +694,7 @@ variable "ec2_otels" {
         }
       }
       "amd64:windows_2019" = {
-        ami             = "ami-08b20395242518494"
+        ami             = "ami-04261d2f02064138e"
         subnet          = "subnet-0c2046d7a0595aa2c"
         security_groups = ["sg-075f379cc5612e984"]
         key_name        = "caos-dev-arm"
@@ -707,7 +707,7 @@ variable "ec2_otels" {
         }
       }
       "amd64:windows_2022" = {
-        ami             = "ami-0feb3a0caad202bce"
+        ami             = "ami-0e34dd1d83773ffa7"
         subnet          = "subnet-0c2046d7a0595aa2c"
         security_groups = ["sg-075f379cc5612e984"]
         key_name        = "caos-dev-arm"
@@ -720,7 +720,7 @@ variable "ec2_otels" {
         }
       }
       "amd64:windows_2025" = {
-        ami             = "ami-059a9049ae7e40d51"
+        ami             = "ami-0bda50f1f8844d701"
         subnet          = "subnet-0c2046d7a0595aa2c"
         security_groups = ["sg-075f379cc5612e984"]
         key_name        = "caos-dev-arm"
